@@ -1,0 +1,24 @@
+# Ignore Maven target directory
+/target/
+
+# Ignore node_modules for frontend
+/frontend/node_modules/
+
+# Ignore IDE files
+*.iml
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore build output
+/dist/
+/build/
+
+# Ignore environment files
+.env
+
